@@ -1,0 +1,4 @@
+interface:
+  display_name: "Tandoor Create Recipe"
+  short_description: "Deutsche Rezepte fuer Tandoor anlegen"
+  default_prompt: "Use $tandoor-create-recipe to turn my recipe idea into a German metric recipe and save it in Tandoor."
